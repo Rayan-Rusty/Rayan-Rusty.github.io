@@ -31,24 +31,30 @@ const CONFIG = {
     external: {
       header: 'My Projects',
       // To hide the `External Projects` section, keep it empty.
-      projects: [
-        {
-          title: 'Rayan',
-          description:
-            'Mental Construct',
-          imageUrl:
+       projects: [
+    {
+      title: 'Mental Construct',
+      description:
+        'A fast-paced skating platformer for Windows, made in Unity by a team. I worked on programming and physics.',
+      imageUrl:
         'https://img.itch.zone/aW1nLzM0MTgzMjQyLnBuZw==/original/x0uXcH.png',
       link: 'https://rusty-exists.itch.io/mental-construct',
-        },
-        {
-          title: 'Project Name',
-          description:
-            'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut.',
-          imageUrl:
-            'https://img.freepik.com/free-vector/illustration-gallery-icon_53876-27002.jpg',
-          link: 'https://example.com',
-        },
-      ],
+    },
+    {
+      title: 'DragonFold',
+      description:
+        'A local co-op hack and slash with cardboard dragons, made by a team. I was the main developer.',
+      imageUrl:
+        'https://img.itch.zone/aW1nLzI3NDU3MTA4LnBuZw==/original/EHZaAU.png',
+      link: 'https://aquasit.itch.io/dragonfold',
+    },
+    {
+      title: 'Marching Cubes',
+      description: 'My implementation of the Marching Cubes algorithm.',
+      imageUrl: 'PASTE_IMAGE_LINK_HERE',
+      link: 'https://github.com/Rayan-Rusty/MarchingCubes',
+    },
+  ],
     },
   },
   seo: { title: 'Portfolio of Rayan', description: 'Game development student at Digital Arts and Entertainment, working with C++, C#.', imageURL: '' },
