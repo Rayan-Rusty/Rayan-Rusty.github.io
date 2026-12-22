@@ -58,19 +58,15 @@ imageUrl:
   ],
     },
   },
-  seo: { title: 'Portfolio of Rayan', description: 'Game development student at Digital Arts and Entertainment, working with C++, C#.', imageURL: '' },
+  seo: { title: 'Portfolio of Rayan', description: 'Game development student at Digital Arts and Entertainment, working with C++ and C#.', imageURL: '' },
   social: {
     linkedin: 'rayan-sayah-968505400',
-    dev: 'Rusty',
     stackoverflow: '32556376/rusty',
     discord: 'perfectly_Rusty',
     email: 'rayan.sayah13@gmail.com',
     website: 'https://rusty-exists.itch.io',
   },
-  resume: {
-    fileUrl:
-      'https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf', // Empty fileUrl will hide the `Download Resume` button.
-  },
+resume: { fileUrl: '' },
   skills: [
     'C#',
     'C++',
@@ -78,10 +74,10 @@ imageUrl:
   ],
   educations: [
     {
-      institution: 'Digital Arts And Enterntainment',
+      institution: 'Digital Arts and Entertainment',
       degree: 'Game Development',
       from: '2024',
-      to: 'currently still studying',
+      to: 'Present',
     }
   ],
   // Display articles from your medium or dev account. (Optional)
