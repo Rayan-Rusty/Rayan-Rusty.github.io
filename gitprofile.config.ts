@@ -51,8 +51,8 @@ const CONFIG = {
     {
       title: 'Marching Cubes',
       description: 'My implementation of the Marching Cubes algorithm.',
-    imageUrl:
-    'https://raw.githubusercontent.com/Rayan-Rusty/MarchingCubes/master/Resources/GifMap.gif',
+imageUrl:
+  'https://raw.githubusercontent.com/Rayan-Rusty/MarchingCubes/master/Resources/Mess.png',
       link: 'https://github.com/Rayan-Rusty/MarchingCubes',
     },
   ],
